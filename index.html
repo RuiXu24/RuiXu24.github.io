@@ -12,56 +12,63 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
-    background: var(--bg); color: var(--text); line-height: 1.85;
+    background: var(--bg); color: var(--text); line-height: 1.8;
     font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
   .hero {
-    min-height: 78vh; display: flex; flex-direction: column;
+    min-height: 74vh; display: flex; flex-direction: column;
     align-items: center; justify-content: center; text-align: center;
-    padding: 80px 24px 60px; position: relative;
-    background: linear-gradient(170deg, #fbe3cb 0%, #fdf8f3 65%, #fdf8f3 100%);
+    padding: 56px 24px 48px; position: relative;
+    background: linear-gradient(170deg, #fbe3cb 0%, #fdf8f3 62%, #fdf8f3 100%);
   }
   .avatar {
-    width: 156px; height: 156px; border-radius: 50%; object-fit: cover;
-    border: 6px solid #fff; box-shadow: 0 18px 45px rgba(194,112,61,.28);
+    width: 196px; height: 196px; border-radius: 50%; object-fit: cover;
+    border: 8px solid #fff; box-shadow: 0 22px 50px rgba(194,112,61,.30);
   }
-  .hero h1 { margin-top: 26px; font-size: 46px; letter-spacing: 1px; color: #8a4b23; }
+  .hero h1 { margin-top: 22px; font-size: 50px; letter-spacing: 1px; color: #8a4b23; }
   .hero .tagline {
-    margin-top: 6px; font-size: 15px; letter-spacing: 3px;
+    margin-top: 4px; font-size: 14px; letter-spacing: 3px;
     text-transform: uppercase; color: var(--accent); font-weight: 600;
   }
-  .hero .sub { margin-top: 14px; color: var(--muted); font-size: 15px; }
+  .hero .sub { margin-top: 10px; color: var(--muted); font-size: 15px; }
   .scroll-hint {
-    position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%);
-    font-size: 12px; letter-spacing: 2px; color: var(--accent-soft);
+    position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%);
+    font-size: 11px; letter-spacing: 2px; color: var(--accent-soft);
     animation: bob 2s ease-in-out infinite;
   }
   @keyframes bob {
     0%, 100% { transform: translate(-50%, 0); }
-    50% { transform: translate(-50%, 8px); }
+    50% { transform: translate(-50%, 7px); }
   }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 24px 90px; }
-  .section { padding: 58px 0; border-top: 1px solid var(--line); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 10px 24px 70px; }
+  .section { padding: 40px 0; border-top: 1px solid var(--line); }
   .section:first-child { border-top: none; }
   .eyebrow {
     font-size: 12px; letter-spacing: 3px; text-transform: uppercase;
-    color: var(--accent-soft); font-weight: 700; margin-bottom: 10px;
+    color: var(--accent-soft); font-weight: 700; margin-bottom: 6px;
   }
-  h2 { font-size: 28px; color: #8a4b23; margin-bottom: 18px; }
+  h2 { font-size: 26px; color: #8a4b23; margin-bottom: 14px; }
+  p { margin-bottom: 8px; }
   .muted { color: var(--muted); }
-  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 4px; }
   @media (max-width: 680px) { .cards { grid-template-columns: 1fr; } }
   .card {
-    background: var(--card); border: 1px solid #f3e6d9; border-radius: 18px;
-    padding: 24px 26px; box-shadow: 0 10px 30px rgba(194,112,61,.07);
+    background: var(--card); border: 1px solid #f3e6d9; border-radius: 16px;
+    padding: 20px 22px; box-shadow: 0 10px 28px rgba(194,112,61,.07);
     transition: transform .25s ease, box-shadow .25s ease;
   }
   .card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(194,112,61,.14); }
-  .card h3 { font-size: 17px; color: #8a4b23; margin-bottom: 8px; }
-  .icon { font-size: 24px; margin-bottom: 10px; display: block; }
-  .facts { list-style: none; margin-top: 6px; }
-  .facts li { padding: 12px 0; border-bottom: 1px dashed var(--line); display: flex; gap: 14px; }
+  .card h3 { font-size: 17px; color: #8a4b23; margin-bottom: 6px; }
+  .icon { font-size: 22px; margin-bottom: 6px; display: block; }
+  .tags { margin-top: 14px; }
+  .tags span {
+    display: inline-block; background: #f7e4d3; color: #9a5a30;
+    padding: 3px 12px; border-radius: 14px; font-size: 13px;
+    margin: 4px 6px 0 0;
+  }
+  .facts { list-style: none; margin-top: 2px; }
+  .facts li { padding: 9px 0; border-bottom: 1px dashed var(--line); display: flex; gap: 14px; }
   .facts li:last-child { border-bottom: none; }
   .facts .k { width: 110px; flex: 0 0 110px; color: var(--muted); font-size: 14px; }
   a {
@@ -70,9 +77,9 @@
     transition: color .2s ease, border-color .2s ease;
   }
   a:hover { color: #8a4b23; border-color: #8a4b23; }
-  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
-  footer { text-align: center; padding: 34px 0 46px; color: #b9a08d; font-size: 13px; }
+  footer { text-align: center; padding: 26px 0 38px; color: #b9a08d; font-size: 13px; }
 </style>
 </head>
 <body>
@@ -94,8 +101,8 @@
          within the Academy of AIAT. This page is my personal homepage for the
          CSI205TC Networking and Distributed Computing coursework, and it is
          hosted with GitHub Pages.</p>
-      <p class="muted" style="margin-top:14px">Scroll down to find what I study,
-         what I enjoy, and how to reach me.</p>
+      <p class="muted">Scroll down to find what I study, what I enjoy, and how to
+         reach me.</p>
     </section>
 
     <section class="section reveal">
@@ -115,16 +122,25 @@
       <div class="cards">
         <div class="card">
           <span class="icon">📚</span>
-          <h3>Reading</h3>
-          <p class="muted">Novels and popular science books. Reading is how I slow down
-             after a day of screens and code.</p>
+          <h3>Reading &amp; Writing</h3>
+          <p class="muted">Western literature is what I love most. I prefer physical
+             books to e-books, and I write essays and short stories of my own in my
+             spare time.</p>
         </div>
         <div class="card">
           <span class="icon">🎵</span>
-          <h3>Music</h3>
-          <p class="muted">I listen to music while studying. It helps me stay focused
-             during long programming sessions.</p>
+          <h3>Music &amp; Musicals</h3>
+          <p class="muted">I listen to music every day and go to musicals whenever I
+             can; <em>Notre-Dame de Paris</em> and <em>The Little Prince</em> are my
+             favourites. I also play several instruments.</p>
         </div>
+      </div>
+      <div class="tags">
+        <span>Guzheng</span>
+        <span>Piano</span>
+        <span>Violin</span>
+        <span>Creative Writing</span>
+        <span>Musicals</span>
       </div>
     </section>
 
